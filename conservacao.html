@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conservação | Lince-Ibérico</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">🐾 Lince-Ibérico</a>
+            <ul>
+                <li><a href="index.html">O Animal</a></li>
+                <li><a href="loja.html">Merchandising</a></li>
+                <li><a href="conservacao.html" class="ativo">Conservação</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Conservação e Futuro</h1>
+        <p>Em 2002 existiam menos de 100 linces-ibéricos em liberdade. Com a reprodução em cativeiro e a reintrodução, a população ultrapassou os 2.000 exemplares.</p>
+        <img class="destaque" src="img/conservacao.jpg" alt="Lince-ibérico em liberdade">
+
+        <h2>Principais Ameaças</h2>
+        <div class="grelha">
+            <div class="cartao">
+                <h3>🚗 Atropelamentos</h3>
+                <p>As estradas fragmentam o território e causam mortes.</p>
+            </div>
+            <div class="cartao">
+                <h3>🦠 Doenças do Coelho</h3>
+                <p>Os surtos no coelho-bravo reduzem o alimento do lince.</p>
+            </div>
+        </div>
+
+        <h2>Adota Simbolicamente um Lince</h2>
+        <form onsubmit="event.preventDefault(); alert('Simulação concluída. Nenhum dado foi enviado.');">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" placeholder="Ex: Ana Silva" required>
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="Ex: ana@email.com" required>
+            <label for="plano">Nível de apoio</label>
+            <select id="plano">
+                <option>Amigo do Lince (10 €/mês)</option>
+                <option>Guardião do Montado (25 €/mês)</option>
+                <option>Protetor da Espécie (50 €/mês)</option>
+            </select>
+            <button type="submit" class="btn">Confirmar adoção</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Lince-Ibérico | Exercício de Git e GitHub</p>
+    </footer>
+</body>
+</html>
